@@ -1,0 +1,8 @@
+# Resources:
+> Timer
+- https://webcodeflow.com/angular-ngx-countdown-timer/
+- http://angular-cd-timer.clemdesign.fr/
+> Inactivity of tab
+- https://www.geeksforgeeks.org/how-to-check-if-a-browser-tab-is-currently-active-or-not/
+- https://howtojs.io/how-to-add-event-listener-to-document-in-angular-12-in-multiple-ways/#:~:text=%20How%20to%20Add%20Event%20Listener%20to%20Document,document%20in%20Angular%2012%20%E2%80%93%20Using...%20More%20
+
