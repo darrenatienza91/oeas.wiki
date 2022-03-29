@@ -7,4 +7,6 @@
 - https://howtojs.io/how-to-add-event-listener-to-document-in-angular-12-in-multiple-ways/#:~:text=%20How%20to%20Add%20Event%20Listener%20to%20Document,document%20in%20Angular%2012%20%E2%80%93%20Using...%20More%20
 - https://developer.mozilla.org/en-US/docs/Web/API/Document/visibilitychange_event
 - https://www.designcise.com/web/tutorial/how-to-detect-if-the-browser-tab-is-active-or-not-using-javascript
+> Rich textbox
+- https://stackoverflow.com/questions/36079280/rich-text-editor-for-angularjs
 
