@@ -10,4 +10,5 @@
 > Rich textbox
 - https://stackoverflow.com/questions/36079280/rich-text-editor-for-angularjs
 - ng-zorro.oschina.io/components/overview/en
+- https://www.npmjs.com/package/ngx-editor
 
