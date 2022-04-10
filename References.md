@@ -1,4 +1,6 @@
 # Resources:
+> URL Rewrite Rule
+- https://angular.io/guide/deployment#server-configuration
 > Timer
 - https://webcodeflow.com/angular-ngx-countdown-timer/
 - http://angular-cd-timer.clemdesign.fr/
