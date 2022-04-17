@@ -18,4 +18,6 @@
 - https://www.npmjs.com/package/antd-css-utilities
 > Bootstrap Utility
 - https://getbootstrap.com/docs/5.0/utilities/spacing/
+> Timer
+- https://stackblitz.com/edit/timer-with-pause-wyuwbq?file=src%2Fapp%2Fapp.component.ts
 
